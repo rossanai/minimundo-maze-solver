@@ -1,0 +1,22 @@
+# Archivos basura del sistema operativo y descargas
+*Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# Archivos compilados de Kotlin/Java
+*.class
+*.jar
+/bin/
+/build/
+/out/
+/target/
+
+# Configuraciones de IDEs (IntelliJ, VS Code, Eclipse)
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# Carpeta de los laberintos de prueba (opcional, por si generan mucho ruido)
+# Si quieres que los laberintos suban a github, borra la siguiente línea:
+# src/txt/
